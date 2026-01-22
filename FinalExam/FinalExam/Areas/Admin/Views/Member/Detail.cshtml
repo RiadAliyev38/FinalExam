@@ -1,0 +1,18 @@
+﻿@using FinalExam.Models
+
+@model Member
+
+
+<div class="card" style="width: 18rem;">
+    <img src="~/images/@Model.Image" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h4 class="card-title">@Model.FullName</h4>
+        <h5 class="card-title">@Model.Position</h5>
+        <p class="card-text">@Model.Description</p>
+        <a asp-action="Index" class="btn btn-google">Cancel</a>
+    </div>
+</div>
+
+
+
+

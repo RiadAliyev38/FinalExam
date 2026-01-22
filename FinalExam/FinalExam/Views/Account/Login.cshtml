@@ -1,0 +1,33 @@
+﻿@using FinalExam.ViewModels.Accounts
+
+
+@model LoginVm
+
+
+<div class="container " >
+    <form method="post" >
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <div class="mb-3">
+            <label asp-for="NameOrEmail" class="form-label">NameOrEmail</label>
+            <input asp-for="NameOrEmail" class="form-control" aria-describedby="emailHelp">
+            <span asp-validation-for="NameOrEmail"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Password" class="form-label">Password</label>
+            <input asp-for="Password" class="form-control" aria-describedby="Password">
+            <span asp-validation-for="Password"></span>
+        </div>
+        
+
+        <button type="submit" class="btn btn-primary" asp-action="Login">Login</button>
+
+        <button class="btn btn-google" asp-controller="Home" asp-action="Index">Cancel</button>
+    </form>
+</div>
